@@ -50,7 +50,7 @@
       "outbounds": [
         "ALL-auto",
         "🇸🇪 Sweden [*CIDR] VK",
-        "🇳🇱 The Netherlands [*CIDR] VK"
+        "🇸🇪 Sweden [*CIDR] VK-1"
       ]
     },
     {
@@ -58,7 +58,7 @@
       "tag": "ALL-auto",
       "outbounds": [
         "🇸🇪 Sweden [*CIDR] VK",
-        "🇳🇱 The Netherlands [*CIDR] VK"
+        "🇸🇪 Sweden [*CIDR] VK-1"
       ],
       "url": "http://cp.cloudflare.com/",
       "interval": "10m"
@@ -95,20 +95,24 @@
     },
     {
       "type": "vless",
-      "tag": "🇳🇱 The Netherlands [*CIDR] VK",
-      "server": "213.219.213.211",
-      "server_port": 443,
-      "uuid": "cd3c5619-e1d6-4b36-9bd6-c8391e638b36",
-      "flow": "",
+      "tag": "🇸🇪 Sweden [*CIDR] VK-1",
+      "server": "83.166.237.124",
+      "server_port": 8444,
+      "uuid": "7961285d-ede4-4548-841f-65cb7ed37bf9",
+      "flow": "xtls-rprx-vision",
       "packet_encoding": "xudp",
-      "transport": {
-        "type": "ws",
-        "path": "/match/09b29cd7/",
-        "headers": {}
-      },
       "tls": {
         "enabled": true,
-        "server_name": "play.vividesk.org"
+        "server_name": "game2.stich.my",
+        "reality": {
+          "enabled": true,
+          "public_key": "h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw",
+          "short_id": "eab3935b74dd7756"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
       }
     }
   ],
