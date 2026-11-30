@@ -49,14 +49,16 @@
       "tag": "ALL",
       "outbounds": [
         "ALL-auto",
-        "🇳🇱 The Netherlands — #62"
+        "🇸🇪 Sweden [*CIDR] VK",
+        "🇳🇱 The Netherlands [*CIDR] VK"
       ]
     },
     {
       "type": "urltest",
       "tag": "ALL-auto",
       "outbounds": [
-        "🇳🇱 The Netherlands — #62"
+        "🇸🇪 Sweden [*CIDR] VK",
+        "🇳🇱 The Netherlands [*CIDR] VK"
       ],
       "url": "http://cp.cloudflare.com/",
       "interval": "10m"
@@ -71,22 +73,42 @@
     },
     {
       "type": "vless",
-      "tag": "🇳🇱 The Netherlands — #62",
-      "server": "185.86.145.183",
+      "tag": "🇸🇪 Sweden [*CIDR] VK",
+      "server": "game2.stich.my",
+      "server_port": 8444,
+      "uuid": "7961285d-ede4-4548-841f-65cb7ed37bf9",
+      "flow": "xtls-rprx-vision",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "game2.stich.my",
+        "reality": {
+          "enabled": true,
+          "public_key": "h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw",
+          "short_id": "eab3935b74dd7756"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱 The Netherlands [*CIDR] VK",
+      "server": "213.219.213.211",
       "server_port": 443,
-      "uuid": "65304dbe-31e2-4af5-83ff-72a271ce900d",
+      "uuid": "cd3c5619-e1d6-4b36-9bd6-c8391e638b36",
       "flow": "",
       "packet_encoding": "xudp",
       "transport": {
         "type": "ws",
-        "path": "/nl7ws",
-        "headers": {
-          "Host": "new.wytys.ru"
-        }
+        "path": "/match/09b29cd7/",
+        "headers": {}
       },
       "tls": {
         "enabled": true,
-        "server_name": "new.wytys.ru"
+        "server_name": "play.vividesk.org"
       }
     }
   ],

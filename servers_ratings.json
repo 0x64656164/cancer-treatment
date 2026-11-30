@@ -1,6 +1,119 @@
 {
-  "servers": {},
+  "servers": {
+    "vless|game2.stich.my|8444|7961285d": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🇸🇪 Sweden [*CIDR] VK",
+        "server": "game2.stich.my",
+        "server_port": 8444,
+        "uuid": "7961285d-ede4-4548-841f-65cb7ed37bf9",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp",
+        "tls": {
+          "enabled": true,
+          "server_name": "game2.stich.my",
+          "reality": {
+            "enabled": true,
+            "public_key": "h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw",
+            "short_id": "eab3935b74dd7756"
+          },
+          "utls": {
+            "enabled": true,
+            "fingerprint": "qq"
+          }
+        }
+      },
+      "link": "vless://7961285d-ede4-4548-841f-65cb7ed37bf9@game2.stich.my:8444?type=tcp&headerType=none&security=reality&encryption=none&sni=game2.stich.my&fp=qq&pbk=h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw&sid=eab3935b74dd7756&flow=xtls-rprx-vision#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": null,
+      "first_seen": "2026-11-30T02:49:16.135026",
+      "last_seen": "2026-11-30T02:49:16.135026",
+      "total_tests": 1,
+      "successful_tests": 1,
+      "speed_history": [
+        37.53634824538101
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-11-30T02:49:16.135026",
+          "success": true,
+          "speed": 37.53634824538101,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 1,
+      "active": false,
+      "staging_until": "2026-11-30T03:49:16.135061",
+      "consecutive_failures": 0
+    },
+    "vless|213.219.213.211|443|cd3c5619": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🇳🇱 The Netherlands [*CIDR] VK",
+        "server": "213.219.213.211",
+        "server_port": 443,
+        "uuid": "cd3c5619-e1d6-4b36-9bd6-c8391e638b36",
+        "flow": "",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/match/09b29cd7/",
+          "headers": {}
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "play.vividesk.org"
+        }
+      },
+      "link": "vless://cd3c5619-e1d6-4b36-9bd6-c8391e638b36@213.219.213.211:443?security=tls&sni=play.vividesk.org&fp=firefox&type=ws&path=%2Fmatch%2F09b29cd7%2F#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "NL",
+      "first_seen": "2026-11-30T02:49:16.135514",
+      "last_seen": "2026-11-30T02:49:16.135514",
+      "total_tests": 1,
+      "successful_tests": 1,
+      "speed_history": [
+        15.243629689015316
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-11-30T02:49:16.135514",
+          "success": true,
+          "speed": 15.243629689015316,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 1,
+      "active": false,
+      "staging_until": "2026-11-30T03:49:16.135523",
+      "consecutive_failures": 0
+    }
+  },
   "metadata": {
-    "last_cleanup": "2026-11-29T21:01:24.276363"
+    "last_cleanup": "2026-11-30T02:49:16.136041"
   }
 }
