@@ -1,179 +1,185 @@
 {
   "servers": {
-    "vless|game2.stich.my|8444|7961285d": {
+    "vless|185.86.147.45|443|5cf0f564": {
       "outbound": {
         "type": "vless",
-        "tag": "🇸🇪 Sweden [*CIDR] VK",
-        "server": "game2.stich.my",
-        "server_port": 8444,
-        "uuid": "7961285d-ede4-4548-841f-65cb7ed37bf9",
-        "flow": "xtls-rprx-vision",
+        "tag": "🇩🇪 Germany [*CIDR] VK",
+        "server": "185.86.147.45",
+        "server_port": 443,
+        "uuid": "5cf0f564-03d8-46d1-86bd-827a838362dd",
+        "flow": "",
         "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/itws",
+          "headers": {
+            "Host": "mama.beryi.pro"
+          }
+        },
         "tls": {
           "enabled": true,
-          "server_name": "game2.stich.my",
-          "reality": {
-            "enabled": true,
-            "public_key": "h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw",
-            "short_id": "eab3935b74dd7756"
-          },
-          "utls": {
-            "enabled": true,
-            "fingerprint": "qq"
-          }
+          "server_name": "mama.beryi.pro"
         }
       },
-      "link": "vless://7961285d-ede4-4548-841f-65cb7ed37bf9@game2.stich.my:8444?type=tcp&headerType=none&security=reality&encryption=none&sni=game2.stich.my&fp=qq&pbk=h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw&sid=eab3935b74dd7756&flow=xtls-rprx-vision#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B%2ACIDR%5D%20VK",
+      "link": "vless://5cf0f564-03d8-46d1-86bd-827a838362dd@185.86.147.45:443?encryption=none&fp=firefox&host=mama.beryi.pro&path=/itws&security=tls&sni=mama.beryi.pro&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D%20VK",
       "group": "EUROPE",
-      "country": null,
-      "first_seen": "2026-11-30T02:49:16.135026",
-      "last_seen": "2026-11-30T12:36:13.472590",
-      "total_tests": 6,
-      "successful_tests": 6,
+      "country": "DE",
+      "first_seen": "2026-12-01T03:21:16.295351",
+      "last_seen": "2026-12-01T03:21:16.296401",
+      "total_tests": 2,
+      "successful_tests": 2,
       "speed_history": [
-        37.53634824538101,
-        28.106384115959187,
-        26.40797214131064,
-        26.39286130031767,
-        26.002082793589906,
-        32.99728582969631
+        38.08290043073609,
+        36.63427013217392
       ],
       "check_history": [
         {
-          "timestamp": "2026-11-30T02:49:16.135026",
+          "timestamp": "2026-12-01T03:21:16.295351",
           "success": true,
-          "speed": 37.53634824538101,
+          "speed": 38.08290043073609,
           "latency": null,
           "error": null
         },
         {
-          "timestamp": "2026-11-30T12:36:10.895936",
+          "timestamp": "2026-12-01T03:21:16.296401",
           "success": true,
-          "speed": 28.106384115959187,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-11-30T12:36:10.898044",
-          "success": true,
-          "speed": 26.40797214131064,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-11-30T12:36:10.898513",
-          "success": true,
-          "speed": 26.39286130031767,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-11-30T12:36:10.899045",
-          "success": true,
-          "speed": 26.002082793589906,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-11-30T12:36:13.472590",
-          "success": true,
-          "speed": 32.99728582969631,
+          "speed": 36.63427013217392,
           "latency": null,
           "error": null
         }
       ],
-      "rating": 0.8677585429778258,
+      "rating": 0.0,
       "rating_components": {
-        "speed": 1.0,
-        "stability": 1.0,
-        "uptime": 0.7420370623333333,
-        "consistency": 0.7102082909403029,
-        "freshness": 0.9994859263364146
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
       },
-      "category": "A",
+      "category": "C",
       "quarantine_until": null,
       "bad_hours": [],
-      "consecutive_successes": 6,
-      "active": true,
-      "staging_until": null,
+      "consecutive_successes": 2,
+      "active": false,
+      "staging_until": "2026-12-01T04:21:16.296412",
       "consecutive_failures": 0
     },
-    "vless|83.166.237.124|8444|7961285d": {
+    "vless|mama.beryi.pro|443|5cf0f564": {
       "outbound": {
         "type": "vless",
-        "tag": "🇸🇪 Sweden [*CIDR] VK",
-        "server": "83.166.237.124",
-        "server_port": 8444,
-        "uuid": "7961285d-ede4-4548-841f-65cb7ed37bf9",
+        "tag": "🇩🇪 Germany [*CIDR] VK",
+        "server": "mama.beryi.pro",
+        "server_port": 443,
+        "uuid": "5cf0f564-03d8-46d1-86bd-827a838362dd",
+        "flow": "",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/itws",
+          "headers": {
+            "Host": "mama.beryi.pro"
+          }
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "mama.beryi.pro"
+        }
+      },
+      "link": "vless://5cf0f564-03d8-46d1-86bd-827a838362dd@mama.beryi.pro:443?type=ws&headerType=none&security=tls&encryption=none&sni=mama.beryi.pro&fp=edge&alpn=http%2F1.1&path=%2Fitws&host=mama.beryi.pro#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "DE",
+      "first_seen": "2026-12-01T03:21:16.297027",
+      "last_seen": "2026-12-01T03:21:16.297027",
+      "total_tests": 1,
+      "successful_tests": 1,
+      "speed_history": [
+        35.970781758477244
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-01T03:21:16.297027",
+          "success": true,
+          "speed": 35.970781758477244,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 1,
+      "active": false,
+      "staging_until": "2026-12-01T04:21:16.297040",
+      "consecutive_failures": 0
+    },
+    "vless|de.chick-chirik.com|443|69c46bb3": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK",
+        "server": "de.chick-chirik.com",
+        "server_port": 443,
+        "uuid": "69c46bb3-f4dd-4ee8-8dc3-6c17e6586624",
         "flow": "xtls-rprx-vision",
         "packet_encoding": "xudp",
         "tls": {
           "enabled": true,
-          "server_name": "game2.stich.my",
+          "server_name": "de.chick-chirik.com",
           "reality": {
             "enabled": true,
-            "public_key": "h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw",
-            "short_id": "eab3935b74dd7756"
+            "public_key": "bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY",
+            "short_id": "4098a82e9c343413"
           },
           "utls": {
             "enabled": true,
-            "fingerprint": "qq"
+            "fingerprint": "edge"
           }
         }
       },
-      "link": "vless://7961285d-ede4-4548-841f-65cb7ed37bf9@83.166.237.124:8444?encryption=none&flow=xtls-rprx-vision&pbk=h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw&security=reality&sid=eab3935b74dd7756&sni=game2.stich.my&type=tcp&fp=ios#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B%2ACIDR%5D%20VK",
+      "link": "vless://69c46bb3-f4dd-4ee8-8dc3-6c17e6586624@de.chick-chirik.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=de.chick-chirik.com&pbk=bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY&sid=4098a82e9c343413&fp=edge#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D%20VK",
       "group": "EUROPE",
-      "country": null,
-      "first_seen": "2026-11-30T12:36:10.896568",
-      "last_seen": "2026-11-30T12:36:10.897563",
-      "total_tests": 3,
-      "successful_tests": 3,
+      "country": "DE",
+      "first_seen": "2026-12-01T03:21:16.297689",
+      "last_seen": "2026-12-01T03:21:16.297689",
+      "total_tests": 1,
+      "successful_tests": 1,
       "speed_history": [
-        27.21293271207809,
-        26.68843807153438,
-        26.590060460460805
+        30.095607154747565
       ],
       "check_history": [
         {
-          "timestamp": "2026-11-30T12:36:10.896568",
+          "timestamp": "2026-12-01T03:21:16.297689",
           "success": true,
-          "speed": 27.21293271207809,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-11-30T12:36:10.897107",
-          "success": true,
-          "speed": 26.68843807153438,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-11-30T12:36:10.897563",
-          "success": true,
-          "speed": 26.590060460460805,
+          "speed": 30.095607154747565,
           "latency": null,
           "error": null
         }
       ],
-      "rating": 0.583258047117984,
+      "rating": 0.0,
       "rating_components": {
-        "speed": 0.907237377518974,
-        "stability": 1.0,
-        "uptime": 0.01,
-        "consistency": 0.9796199700295218,
-        "freshness": 0.9989904974082466
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
       },
-      "category": "B",
+      "category": "C",
       "quarantine_until": null,
       "bad_hours": [],
-      "consecutive_successes": 3,
-      "active": true,
-      "staging_until": null,
+      "consecutive_successes": 1,
+      "active": false,
+      "staging_until": "2026-12-01T04:21:16.297700",
       "consecutive_failures": 0
     }
   },
   "metadata": {
-    "last_cleanup": "2026-11-30T12:36:16.143766"
+    "last_cleanup": "2026-12-01T03:21:23.406794"
   }
 }

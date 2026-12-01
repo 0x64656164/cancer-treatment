@@ -47,16 +47,18 @@
       "tag": "ALL",
       "outbounds": [
         "ALL-auto",
-        "🇸🇪 Sweden [*CIDR] VK",
-        "🇸🇪 Sweden [*CIDR] VK-1"
+        "🇩🇪 Germany [*CIDR] VK",
+        "🇩🇪 Germany [*CIDR] VK-1",
+        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK"
       ]
     },
     {
       "type": "urltest",
       "tag": "ALL-auto",
       "outbounds": [
-        "🇸🇪 Sweden [*CIDR] VK",
-        "🇸🇪 Sweden [*CIDR] VK-1"
+        "🇩🇪 Germany [*CIDR] VK",
+        "🇩🇪 Germany [*CIDR] VK-1",
+        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK"
       ],
       "url": "http://cp.cloudflare.com/",
       "interval": "10m"
@@ -71,45 +73,63 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 Sweden [*CIDR] VK",
-      "server": "game2.stich.my",
-      "server_port": 8444,
-      "uuid": "7961285d-ede4-4548-841f-65cb7ed37bf9",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇩🇪 Germany [*CIDR] VK",
+      "server": "185.86.147.45",
+      "server_port": 443,
+      "uuid": "5cf0f564-03d8-46d1-86bd-827a838362dd",
+      "flow": "",
       "packet_encoding": "xudp",
+      "transport": {
+        "type": "ws",
+        "path": "/itws",
+        "headers": {
+          "Host": "mama.beryi.pro"
+        }
+      },
       "tls": {
         "enabled": true,
-        "server_name": "game2.stich.my",
-        "reality": {
-          "enabled": true,
-          "public_key": "h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw",
-          "short_id": "eab3935b74dd7756"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
+        "server_name": "mama.beryi.pro"
       }
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 Sweden [*CIDR] VK-1",
-      "server": "83.166.237.124",
-      "server_port": 8444,
-      "uuid": "7961285d-ede4-4548-841f-65cb7ed37bf9",
+      "tag": "🇩🇪 Germany [*CIDR] VK-1",
+      "server": "mama.beryi.pro",
+      "server_port": 443,
+      "uuid": "5cf0f564-03d8-46d1-86bd-827a838362dd",
+      "flow": "",
+      "packet_encoding": "xudp",
+      "transport": {
+        "type": "ws",
+        "path": "/itws",
+        "headers": {
+          "Host": "mama.beryi.pro"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "mama.beryi.pro"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK",
+      "server": "de.chick-chirik.com",
+      "server_port": 443,
+      "uuid": "69c46bb3-f4dd-4ee8-8dc3-6c17e6586624",
       "flow": "xtls-rprx-vision",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "game2.stich.my",
+        "server_name": "de.chick-chirik.com",
         "reality": {
           "enabled": true,
-          "public_key": "h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw",
-          "short_id": "eab3935b74dd7756"
+          "public_key": "bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY",
+          "short_id": "4098a82e9c343413"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "edge"
         }
       }
     }
