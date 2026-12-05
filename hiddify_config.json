@@ -49,16 +49,14 @@
       "tag": "ALL",
       "outbounds": [
         "ALL-auto",
-        "🇪🇸 Spain [*CIDR] VK",
-        "🇨🇦 Canada [*CIDR] VK"
+        "🇪🇪 Estonia | 🌐 [*CIDR] VK"
       ]
     },
     {
       "type": "urltest",
       "tag": "ALL-auto",
       "outbounds": [
-        "🇪🇸 Spain [*CIDR] VK",
-        "🇨🇦 Canada [*CIDR] VK"
+        "🇪🇪 Estonia | 🌐 [*CIDR] VK"
       ],
       "url": "http://cp.cloudflare.com/",
       "interval": "10m"
@@ -72,27 +70,16 @@
       "tag": "block"
     },
     {
-      "type": "trojan",
-      "tag": "🇪🇸 Spain [*CIDR] VK",
-      "server": "185.86.147.171",
-      "server_port": 2223,
-      "password": "Bo6PA5Fc4Ezqnbbmej1nEVUW0HrE2W71",
-      "tls": {
-        "enabled": true,
-        "server_name": "vkc9.secured-by-tenzo.sbs"
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇨🇦 Canada [*CIDR] VK",
-      "server": "83.166.239.199",
-      "server_port": 2109,
+      "tag": "🇪🇪 Estonia | 🌐 [*CIDR] VK",
+      "server": "89.208.210.17",
+      "server_port": 2104,
       "uuid": "396c8904-49bf-4d4f-828e-ce86298e19f6",
       "flow": "xtls-rprx-vision",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "59e3e5.relay-edge.net",
+        "server_name": "419ec9.relay-edge.net",
         "reality": {
           "enabled": true,
           "public_key": "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI",
