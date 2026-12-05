@@ -1,6 +1,112 @@
 {
-  "servers": {},
+  "servers": {
+    "trojan|185.86.147.171|2223|Bo6PA5Fc": {
+      "outbound": {
+        "type": "trojan",
+        "tag": "🇪🇸 Spain [*CIDR] VK",
+        "server": "185.86.147.171",
+        "server_port": 2223,
+        "password": "Bo6PA5Fc4Ezqnbbmej1nEVUW0HrE2W71",
+        "tls": {
+          "enabled": true,
+          "server_name": "vkc9.secured-by-tenzo.sbs"
+        }
+      },
+      "link": "trojan://Bo6PA5Fc4Ezqnbbmej1nEVUW0HrE2W71@185.86.147.171:2223?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http%2F1.1&fp=edge#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "PL",
+      "first_seen": "2026-12-05T09:30:27.631870",
+      "last_seen": "2026-12-05T09:30:27.631870",
+      "total_tests": 1,
+      "successful_tests": 1,
+      "speed_history": [
+        15.210360818406052
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-05T09:30:27.631870",
+          "success": true,
+          "speed": 15.210360818406052,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 1,
+      "active": false,
+      "staging_until": "2026-12-05T10:30:27.631897",
+      "consecutive_failures": 0
+    },
+    "vless|83.166.239.199|2109|396c8904": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🇨🇦 Canada [*CIDR] VK",
+        "server": "83.166.239.199",
+        "server_port": 2109,
+        "uuid": "396c8904-49bf-4d4f-828e-ce86298e19f6",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp",
+        "tls": {
+          "enabled": true,
+          "server_name": "59e3e5.relay-edge.net",
+          "reality": {
+            "enabled": true,
+            "public_key": "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI",
+            "short_id": "11f303a9ff001d7c"
+          },
+          "utls": {
+            "enabled": true,
+            "fingerprint": "qq"
+          }
+        }
+      },
+      "link": "vless://396c8904-49bf-4d4f-828e-ce86298e19f6@83.166.239.199:2109?flow=xtls-rprx-vision&security=reality&sni=59e3e5.relay-edge.net&fp=qq&pbk=4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI&sid=11f303a9ff001d7c&encryption=none&type=tcp#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "CA",
+      "first_seen": "2026-12-05T09:30:27.632298",
+      "last_seen": "2026-12-05T09:30:27.632298",
+      "total_tests": 1,
+      "successful_tests": 1,
+      "speed_history": [
+        9.746852596723116
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-05T09:30:27.632298",
+          "success": true,
+          "speed": 9.746852596723116,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 1,
+      "active": false,
+      "staging_until": "2026-12-05T10:30:27.632306",
+      "consecutive_failures": 0
+    }
+  },
   "metadata": {
-    "last_cleanup": "2026-12-05T01:27:49.212759"
+    "last_cleanup": "2026-12-05T09:30:27.632826"
   }
 }
