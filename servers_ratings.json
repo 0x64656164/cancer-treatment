@@ -1,6 +1,89 @@
 {
-  "servers": {},
+  "servers": {
+    "vless|acacia.gaznw.my|443|5788c099": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🇧🇷 Brazil | [*CIDR]",
+        "server": "acacia.gaznw.my",
+        "server_port": 443,
+        "uuid": "5788c099-b46c-470b-b984-11a31a67ac64",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp",
+        "tls": {
+          "enabled": true,
+          "server_name": "acacia.gaznw.my",
+          "reality": {
+            "enabled": true,
+            "public_key": "oKG1EhkfIvBM6xLEk7ck51ZbjvUKDR22RNjTJR_7sTU",
+            "short_id": "46da9a2868751b85"
+          },
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          }
+        }
+      },
+      "link": "vless://5788c099-b46c-470b-b984-11a31a67ac64@acacia.gaznw.my:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=oKG1EhkfIvBM6xLEk7ck51ZbjvUKDR22RNjTJR_7sTU&sid=46da9a2868751b85&sni=acacia.gaznw.my&fp=ios#%F0%9F%87%A7%F0%9F%87%B7%20Brazil%20%7C%20%5B%2ACIDR%5D",
+      "group": "EUROPE",
+      "country": null,
+      "first_seen": "2026-12-09T14:13:07.689530",
+      "last_seen": "2026-12-09T14:13:07.690717",
+      "total_tests": 4,
+      "successful_tests": 4,
+      "speed_history": [
+        19.629677401053005,
+        18.88585400246438,
+        16.53818576755014,
+        13.692758181326125
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-09T14:13:07.689530",
+          "success": true,
+          "speed": 19.629677401053005,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-09T14:13:07.690048",
+          "success": true,
+          "speed": 18.88585400246438,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-09T14:13:07.690368",
+          "success": true,
+          "speed": 16.53818576755014,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-09T14:13:07.690717",
+          "success": true,
+          "speed": 13.692758181326125,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.5770311849457126,
+      "rating_components": {
+        "speed": 1.0,
+        "stability": 1.0,
+        "uptime": 0.01,
+        "consistency": 0.7303119525627662,
+        "freshness": 0.999999931262907
+      },
+      "category": "B",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 4,
+      "active": true,
+      "staging_until": null,
+      "consecutive_failures": 0
+    }
+  },
   "metadata": {
-    "last_cleanup": "2026-12-09T01:58:11.679624"
+    "last_cleanup": "2026-12-09T14:13:07.691449"
   }
 }
