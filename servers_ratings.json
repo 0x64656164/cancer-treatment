@@ -27,14 +27,15 @@
       "group": "EUROPE",
       "country": "JP",
       "first_seen": "2026-12-10T21:08:01.455169",
-      "last_seen": "2026-12-10T21:08:01.458115",
-      "total_tests": 4,
-      "successful_tests": 4,
+      "last_seen": "2026-12-11T11:03:15.567464",
+      "total_tests": 5,
+      "successful_tests": 5,
       "speed_history": [
         4.7602477085009223e-05,
         4.502711961956447e-05,
         4.803039153043084e-05,
-        4.310179379877349e-05
+        4.310179379877349e-05,
+        4.964655963875015e-05
       ],
       "check_history": [
         {
@@ -64,156 +65,33 @@
           "speed": 4.310179379877349e-05,
           "latency": null,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-11T11:03:15.567464",
+          "success": true,
+          "speed": 4.964655963875015e-05,
+          "latency": null,
+          "error": null
         }
       ],
-      "rating": 0.4040018043498133,
+      "rating": 0.7150868512881619,
       "rating_components": {
-        "speed": 1.1154842222658284e-05,
+        "speed": 1.1334819225167435e-05,
         "stability": 1.0,
-        "uptime": 0.01,
-        "consistency": 0.9999959972095928,
-        "freshness": 0.9999998244027297
+        "uptime": 0.7880196491049383,
+        "consistency": 0.9999953515115058,
+        "freshness": 0.9991812635412729
       },
-      "category": "B",
+      "category": "A",
       "quarantine_until": null,
       "bad_hours": [],
-      "consecutive_successes": 4,
+      "consecutive_successes": 5,
       "active": true,
       "staging_until": null,
-      "consecutive_failures": 0
-    },
-    "vless|89.208.196.130|7447|7e3b4184": {
-      "outbound": {
-        "type": "vless",
-        "tag": "🇯🇵 Japan | [*CIDR] VK",
-        "server": "89.208.196.130",
-        "server_port": 7447,
-        "uuid": "7e3b4184-f063-4625-8686-9f7ff82818b5",
-        "flow": "xtls-rprx-vision",
-        "packet_encoding": "xudp",
-        "tls": {
-          "enabled": true,
-          "server_name": "www.oracle.com",
-          "reality": {
-            "enabled": true,
-            "public_key": "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw",
-            "short_id": "c643a34162d37587"
-          },
-          "utls": {
-            "enabled": true,
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      "link": "vless://7e3b4184-f063-4625-8686-9f7ff82818b5@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=ios#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20%5B%2ACIDR%5D%20VK",
-      "group": "EUROPE",
-      "country": "JP",
-      "first_seen": "2026-12-10T21:08:01.455873",
-      "last_seen": "2026-12-10T21:08:01.457367",
-      "total_tests": 4,
-      "successful_tests": 4,
-      "speed_history": [
-        4.7431109005843265e-05,
-        4.760801614584882e-05,
-        4.483249529695953e-05,
-        4.640329319892423e-05
-      ],
-      "check_history": [
-        {
-          "timestamp": "2026-12-10T21:08:01.455873",
-          "success": true,
-          "speed": 4.7431109005843265e-05,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-12-10T21:08:01.456277",
-          "success": true,
-          "speed": 4.760801614584882e-05,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-12-10T21:08:01.456646",
-          "success": true,
-          "speed": 4.483249529695953e-05,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-12-10T21:08:01.457367",
-          "success": true,
-          "speed": 4.640329319892423e-05,
-          "latency": null,
-          "error": null
-        }
-      ],
-      "rating": 0.4040019920291965,
-      "rating_components": {
-        "speed": 1.1307396177710464e-05,
-        "stability": 1.0,
-        "uptime": 0.01,
-        "consistency": 0.9999977941682925,
-        "freshness": 0.9999996742208782
-      },
-      "category": "B",
-      "quarantine_until": null,
-      "bad_hours": [],
-      "consecutive_successes": 4,
-      "active": true,
-      "staging_until": null,
-      "consecutive_failures": 0
-    },
-    "hysteria2|ee.chick-chirik.com|443|7e3b4184": {
-      "outbound": {
-        "type": "hysteria2",
-        "tag": "🇪🇪 Estonia [*CIDR] VK",
-        "server": "ee.chick-chirik.com",
-        "server_port": 443,
-        "password": "7e3b4184-f063-4625-8686-9f7ff82818b5",
-        "tls": {
-          "enabled": true,
-          "server_name": "nl.chick-chirik.com",
-          "insecure": false
-        }
-      },
-      "link": "hysteria2://7e3b4184-f063-4625-8686-9f7ff82818b5@ee.chick-chirik.com:443/?sni=nl.chick-chirik.com&fm=%7B%22quicParams%22%3A%7B%22debug%22%3Afalse%2C%22congestion%22%3A%22bbr%22%7D%7D#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK",
-      "group": "EUROPE",
-      "country": "EE",
-      "first_seen": "2026-12-10T21:08:01.458465",
-      "last_seen": "2026-12-10T21:08:01.458465",
-      "total_tests": 1,
-      "successful_tests": 1,
-      "speed_history": [
-        4.118430775751174
-      ],
-      "check_history": [
-        {
-          "timestamp": "2026-12-10T21:08:01.458465",
-          "success": true,
-          "speed": 4.118430775751174,
-          "latency": null,
-          "error": null
-        }
-      ],
-      "rating": 0.0,
-      "rating_components": {
-        "speed": 0.0,
-        "stability": 0.0,
-        "uptime": 0.0,
-        "consistency": 0.0,
-        "freshness": 0.0
-      },
-      "category": "C",
-      "quarantine_until": null,
-      "bad_hours": [],
-      "consecutive_successes": 1,
-      "active": false,
-      "staging_until": "2026-12-10T22:08:01.458516",
       "consecutive_failures": 0
     }
   },
   "metadata": {
-    "last_cleanup": "2026-12-10T21:08:01.459505"
+    "last_cleanup": "2026-12-11T11:03:19.822143"
   }
 }
