@@ -1,97 +1,55 @@
 {
   "servers": {
-    "vless|89.208.196.130|7447|fe46a700": {
+    "hysteria2|84.23.52.120|443|fe46a700": {
       "outbound": {
-        "type": "vless",
-        "tag": "🇯🇵 Japan [*CIDR] VK",
-        "server": "89.208.196.130",
-        "server_port": 7447,
-        "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
-        "flow": "xtls-rprx-vision",
-        "packet_encoding": "xudp",
+        "type": "hysteria2",
+        "tag": "🇪🇪 Estonia [*CIDR] VK",
+        "server": "84.23.52.120",
+        "server_port": 443,
+        "password": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
         "tls": {
           "enabled": true,
-          "server_name": "www.oracle.com",
-          "reality": {
-            "enabled": true,
-            "public_key": "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw",
-            "short_id": "c643a34162d37587"
-          },
-          "utls": {
-            "enabled": true,
-            "fingerprint": "edge"
-          }
+          "server_name": "nl.chick-chirik.com",
+          "insecure": false
         }
       },
-      "link": "vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B%2ACIDR%5D%20VK",
+      "link": "hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@84.23.52.120:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK",
       "group": "EUROPE",
-      "country": "JP",
-      "first_seen": "2026-12-10T21:08:01.455169",
-      "last_seen": "2026-12-11T11:03:15.567464",
-      "total_tests": 5,
-      "successful_tests": 5,
+      "country": "EE",
+      "first_seen": "2026-12-12T03:58:25.289287",
+      "last_seen": "2026-12-12T03:58:25.289287",
+      "total_tests": 1,
+      "successful_tests": 1,
       "speed_history": [
-        4.7602477085009223e-05,
-        4.502711961956447e-05,
-        4.803039153043084e-05,
-        4.310179379877349e-05,
-        4.964655963875015e-05
+        4.54674822596337
       ],
       "check_history": [
         {
-          "timestamp": "2026-12-10T21:08:01.455169",
+          "timestamp": "2026-12-12T03:58:25.289287",
           "success": true,
-          "speed": 4.7602477085009223e-05,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-12-10T21:08:01.457012",
-          "success": true,
-          "speed": 4.502711961956447e-05,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-12-10T21:08:01.457743",
-          "success": true,
-          "speed": 4.803039153043084e-05,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-12-10T21:08:01.458115",
-          "success": true,
-          "speed": 4.310179379877349e-05,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-12-11T11:03:15.567464",
-          "success": true,
-          "speed": 4.964655963875015e-05,
+          "speed": 4.54674822596337,
           "latency": null,
           "error": null
         }
       ],
-      "rating": 0.7150868512881619,
+      "rating": 0.0,
       "rating_components": {
-        "speed": 1.1334819225167435e-05,
-        "stability": 1.0,
-        "uptime": 0.7880196491049383,
-        "consistency": 0.9999953515115058,
-        "freshness": 0.9991812635412729
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
       },
-      "category": "A",
+      "category": "C",
       "quarantine_until": null,
       "bad_hours": [],
-      "consecutive_successes": 5,
-      "active": true,
-      "staging_until": null,
+      "consecutive_successes": 1,
+      "active": false,
+      "staging_until": "2026-12-12T04:58:25.289308",
       "consecutive_failures": 0
     }
   },
   "metadata": {
-    "last_cleanup": "2026-12-11T11:03:19.822143"
+    "last_cleanup": "2026-12-12T03:58:34.953537"
   }
 }

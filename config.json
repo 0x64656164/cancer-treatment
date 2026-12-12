@@ -47,14 +47,14 @@
       "tag": "ALL",
       "outbounds": [
         "ALL-auto",
-        "🇯🇵 Japan [*CIDR] VK"
+        "🇪🇪 Estonia [*CIDR] VK"
       ]
     },
     {
       "type": "urltest",
       "tag": "ALL-auto",
       "outbounds": [
-        "🇯🇵 Japan [*CIDR] VK"
+        "🇪🇪 Estonia [*CIDR] VK"
       ],
       "url": "http://cp.cloudflare.com/",
       "interval": "10m"
@@ -68,25 +68,15 @@
       "tag": "block"
     },
     {
-      "type": "vless",
-      "tag": "🇯🇵 Japan [*CIDR] VK",
-      "server": "89.208.196.130",
-      "server_port": 7447,
-      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
-      "flow": "xtls-rprx-vision",
-      "packet_encoding": "xudp",
+      "type": "hysteria2",
+      "tag": "🇪🇪 Estonia [*CIDR] VK",
+      "server": "84.23.52.120",
+      "server_port": 443,
+      "password": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
       "tls": {
         "enabled": true,
-        "server_name": "www.oracle.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw",
-          "short_id": "c643a34162d37587"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
+        "server_name": "nl.chick-chirik.com",
+        "insecure": false
       }
     }
   ],
