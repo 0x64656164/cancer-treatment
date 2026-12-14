@@ -39,26 +39,24 @@
       "type": "selector",
       "tag": "proxy",
       "outbounds": [
-        "EUROPE"
+        "ALL"
       ]
     },
     {
       "type": "selector",
-      "tag": "EUROPE",
+      "tag": "ALL",
       "outbounds": [
-        "EUROPE-auto",
+        "ALL-auto",
         "🇺🇸 United States [*CIDR] VK",
-        "🇺🇸 United States [*CIDR] VK-1",
-        "🇫🇮 Finland | 🌐 [*CIDR] VK"
+        "🇺🇸 United States [*CIDR] VK-1"
       ]
     },
     {
       "type": "urltest",
-      "tag": "EUROPE-auto",
+      "tag": "ALL-auto",
       "outbounds": [
         "🇺🇸 United States [*CIDR] VK",
-        "🇺🇸 United States [*CIDR] VK-1",
-        "🇫🇮 Finland | 🌐 [*CIDR] VK"
+        "🇺🇸 United States [*CIDR] VK-1"
       ],
       "url": "http://cp.cloudflare.com/",
       "interval": "10m"
@@ -74,26 +72,6 @@
     {
       "type": "vless",
       "tag": "🇺🇸 United States [*CIDR] VK",
-      "server": "cedar74.tidecanvas.top",
-      "server_port": 443,
-      "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
-      "flow": "",
-      "packet_encoding": "xudp",
-      "transport": {
-        "type": "ws",
-        "path": "/api/wash/v74-de",
-        "headers": {
-          "Host": "cedar74.tidecanvas.top"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "cedar74.tidecanvas.top"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 United States [*CIDR] VK-1",
       "server": "146.185.242.74",
       "server_port": 443,
       "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
@@ -113,22 +91,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 Finland | 🌐 [*CIDR] VK",
-      "server": "notes128.gazette.help",
+      "tag": "🇺🇸 United States [*CIDR] VK-1",
+      "server": "cedar74.tidecanvas.top",
       "server_port": 443,
-      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
+      "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
       "flow": "",
       "packet_encoding": "xudp",
       "transport": {
         "type": "ws",
-        "path": "/api/notes/v128-fi",
+        "path": "/api/wash/v74-de",
         "headers": {
-          "Host": "notes128.gazette.help"
+          "Host": "cedar74.tidecanvas.top"
         }
       },
       "tls": {
         "enabled": true,
-        "server_name": "notes128.gazette.help"
+        "server_name": "cedar74.tidecanvas.top"
       }
     }
   ],

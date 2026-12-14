@@ -25,14 +25,19 @@
       "group": "EUROPE",
       "country": "DE",
       "first_seen": "2026-12-14T00:07:26.783161",
-      "last_seen": "2026-12-14T00:07:26.785295",
-      "total_tests": 4,
-      "successful_tests": 4,
+      "last_seen": "2026-12-14T11:53:33.616880",
+      "total_tests": 9,
+      "successful_tests": 9,
       "speed_history": [
         5.0610187378129945,
         4.891914080045519,
         4.737257655418744,
-        4.291409910080558
+        4.291409910080558,
+        35.57659727441193,
+        9.559665267884311,
+        5.999189215993292,
+        5.875597817503608,
+        35.879696980075664
       ],
       "check_history": [
         {
@@ -62,20 +67,55 @@
           "speed": 4.291409910080558,
           "latency": null,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-14T11:53:31.205115",
+          "success": true,
+          "speed": 35.57659727441193,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-14T11:53:31.206540",
+          "success": true,
+          "speed": 9.559665267884311,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-14T11:53:31.207879",
+          "success": true,
+          "speed": 5.999189215993292,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-14T11:53:31.208612",
+          "success": true,
+          "speed": 5.875597817503608,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-14T11:53:33.616880",
+          "success": true,
+          "speed": 35.879696980075664,
+          "latency": null,
+          "error": null
         }
       ],
-      "rating": 0.591944811174147,
+      "rating": 0.7801452093797985,
       "rating_components": {
-        "speed": 1.0,
+        "speed": 0.8735455041317038,
         "stability": 1.0,
-        "uptime": 0.01,
-        "consistency": 0.8794491659024373,
-        "freshness": 0.9999992972260222
+        "uptime": 0.764117728632716,
+        "consistency": 0.0,
+        "freshness": 0.9985934473358083
       },
-      "category": "B",
+      "category": "A",
       "quarantine_until": null,
       "bad_hours": [],
-      "consecutive_successes": 4,
+      "consecutive_successes": 9,
       "active": true,
       "staging_until": null,
       "consecutive_failures": 0
@@ -105,13 +145,18 @@
       "group": "EUROPE",
       "country": "DE",
       "first_seen": "2026-12-14T00:07:26.784048",
-      "last_seen": "2026-12-14T00:07:26.785729",
-      "total_tests": 3,
-      "successful_tests": 3,
+      "last_seen": "2026-12-14T11:53:33.428887",
+      "total_tests": 8,
+      "successful_tests": 8,
       "speed_history": [
         4.82208013587579,
         4.403225145549233,
-        4.084849915417814
+        4.084849915417814,
+        37.34558880223246,
+        11.74069337484437,
+        7.097692818010158,
+        5.591195575416844,
+        38.752002337324825
       ],
       "check_history": [
         {
@@ -134,162 +179,61 @@
           "speed": 4.084849915417814,
           "latency": null,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-14T11:53:31.204147",
+          "success": true,
+          "speed": 37.34558880223246,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-14T11:53:31.205848",
+          "success": true,
+          "speed": 11.74069337484437,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-14T11:53:31.207247",
+          "success": true,
+          "speed": 7.097692818010158,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-14T11:53:31.209338",
+          "success": true,
+          "speed": 5.591195575416844,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-14T11:53:33.428887",
+          "success": true,
+          "speed": 38.752002337324825,
+          "latency": null,
+          "error": null
         }
       ],
-      "rating": 0.5773808745939357,
+      "rating": 0.8054306845831759,
       "rating_components": {
-        "speed": 0.9349513864673962,
+        "speed": 1.0,
         "stability": 1.0,
-        "uptime": 0.01,
-        "consistency": 0.8639069142403788,
-        "freshness": 0.9999993725094576
-      },
-      "category": "B",
-      "quarantine_until": null,
-      "bad_hours": [],
-      "consecutive_successes": 3,
-      "active": true,
-      "staging_until": null,
-      "consecutive_failures": 0
-    },
-    "vless|37.139.40.128|443|ffa07fbb": {
-      "outbound": {
-        "type": "vless",
-        "tag": "🇫🇮 Finland | 🌐 [*CIDR] VK",
-        "server": "37.139.40.128",
-        "server_port": 443,
-        "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
-        "flow": "",
-        "packet_encoding": "xudp",
-        "transport": {
-          "type": "ws",
-          "path": "/api/notes/v128-fi",
-          "headers": {
-            "Host": "notes128.gazette.help"
-          }
-        },
-        "tls": {
-          "enabled": true,
-          "server_name": "notes128.gazette.help"
-        }
-      },
-      "link": "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&type=ws&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-fi&fp=ios#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK",
-      "group": "EUROPE",
-      "country": "FI",
-      "first_seen": "2026-12-14T00:07:26.786123",
-      "last_seen": "2026-12-14T00:07:26.788320",
-      "total_tests": 2,
-      "successful_tests": 2,
-      "speed_history": [
-        2.8129145462883804,
-        0.4417746367558664
-      ],
-      "check_history": [
-        {
-          "timestamp": "2026-12-14T00:07:26.786123",
-          "success": true,
-          "speed": 2.8129145462883804,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-12-14T00:07:26.788320",
-          "success": true,
-          "speed": 0.4417746367558664,
-          "latency": null,
-          "error": null
-        }
-      ],
-      "rating": 0.0,
-      "rating_components": {
-        "speed": 0.0,
-        "stability": 0.0,
-        "uptime": 0.0,
+        "uptime": 0.7641177260246913,
         "consistency": 0.0,
-        "freshness": 0.0
+        "freshness": 0.9985572944886625
       },
-      "category": "C",
+      "category": "A",
       "quarantine_until": null,
       "bad_hours": [],
-      "consecutive_successes": 2,
-      "active": false,
-      "staging_until": "2026-12-14T01:07:26.788328",
-      "consecutive_failures": 0
-    },
-    "vless|notes128.gazette.help|443|ffa07fbb": {
-      "outbound": {
-        "type": "vless",
-        "tag": "🇫🇮 Finland | 🌐 [*CIDR] VK",
-        "server": "notes128.gazette.help",
-        "server_port": 443,
-        "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
-        "flow": "",
-        "packet_encoding": "xudp",
-        "transport": {
-          "type": "ws",
-          "path": "/api/notes/v128-fi",
-          "headers": {
-            "Host": "notes128.gazette.help"
-          }
-        },
-        "tls": {
-          "enabled": true,
-          "server_name": "notes128.gazette.help"
-        }
-      },
-      "link": "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@notes128.gazette.help:443?encryption=none&type=ws&security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&path=%2Fapi%2Fnotes%2Fv128-fi&host=notes128.gazette.help&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D%20VK",
-      "group": "EUROPE",
-      "country": "FI",
-      "first_seen": "2026-12-14T00:07:26.786645",
-      "last_seen": "2026-12-14T00:07:26.787775",
-      "total_tests": 3,
-      "successful_tests": 3,
-      "speed_history": [
-        1.9465232871642066,
-        1.3858595441002488,
-        1.1506462512013256
-      ],
-      "check_history": [
-        {
-          "timestamp": "2026-12-14T00:07:26.786645",
-          "success": true,
-          "speed": 1.9465232871642066,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-12-14T00:07:26.787184",
-          "success": true,
-          "speed": 1.3858595441002488,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-12-14T00:07:26.787775",
-          "success": true,
-          "speed": 1.1506462512013256,
-          "latency": null,
-          "error": null
-        }
-      ],
-      "rating": 0.42229910869054904,
-      "rating_components": {
-        "speed": 0.3149034849134774,
-        "stability": 1.0,
-        "uptime": 0.01,
-        "consistency": 0.5531844734716684,
-        "freshness": 0.999999762404578
-      },
-      "category": "B",
-      "quarantine_until": null,
-      "bad_hours": [],
-      "consecutive_successes": 3,
+      "consecutive_successes": 8,
       "active": true,
       "staging_until": null,
       "consecutive_failures": 0
     }
   },
   "metadata": {
-    "last_cleanup": "2026-12-14T00:07:26.789758"
+    "last_cleanup": "2026-12-14T11:53:40.928048"
   }
 }
