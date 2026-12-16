@@ -1,6 +1,447 @@
 {
-  "servers": {},
+  "servers": {
+    "vless|notes128.gazette.help|443|ffa07fbb": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🇫🇮 Finland | 🌐 [*CIDR] VK",
+        "server": "notes128.gazette.help",
+        "server_port": 443,
+        "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
+        "flow": "",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/api/notes/v128-fi",
+          "headers": {
+            "Host": "notes128.gazette.help"
+          }
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "notes128.gazette.help"
+        }
+      },
+      "link": "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@notes128.gazette.help:443?encryption=none&type=ws&security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&path=%2Fapi%2Fnotes%2Fv128-fi&host=notes128.gazette.help&fp=ios#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": null,
+      "first_seen": "2026-12-16T04:29:51.774257",
+      "last_seen": "2026-12-16T04:29:51.779611",
+      "total_tests": 7,
+      "successful_tests": 7,
+      "speed_history": [
+        9.588716122471627,
+        9.674995452438722,
+        8.81180635201175,
+        7.6426654612047775,
+        6.996801670276927,
+        6.339657614882753,
+        6.16878938889624
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-16T04:29:51.774257",
+          "success": true,
+          "speed": 9.588716122471627,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.774825",
+          "success": true,
+          "speed": 9.674995452438722,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.775615",
+          "success": true,
+          "speed": 8.81180635201175,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.776351",
+          "success": true,
+          "speed": 7.6426654612047775,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.777184",
+          "success": true,
+          "speed": 6.996801670276927,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.779095",
+          "success": true,
+          "speed": 6.339657614882753,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.779611",
+          "success": true,
+          "speed": 6.16878938889624,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.5692553388081266,
+      "rating_components": {
+        "speed": 1.0,
+        "stability": 1.0,
+        "uptime": 0.01,
+        "consistency": 0.6525730360758508,
+        "freshness": 0.9999869013369436
+      },
+      "category": "B",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 7,
+      "active": true,
+      "staging_until": null,
+      "consecutive_failures": 0
+    },
+    "vless|37.139.40.128|443|ffa07fbb": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🌐 Anycast-IP | 🇫🇮 [*CIDR] VK",
+        "server": "37.139.40.128",
+        "server_port": 443,
+        "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
+        "flow": "",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/api/notes/v128-fi",
+          "headers": {
+            "Host": "notes128.gazette.help"
+          }
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "notes128.gazette.help"
+        }
+      },
+      "link": "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?fp=firefox&path=%2Fapi%2Fnotes%2Fv128-fi&security=tls&sni=notes128.gazette.help&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%AE%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": null,
+      "first_seen": "2026-12-16T04:29:51.775175",
+      "last_seen": "2026-12-16T04:29:51.780712",
+      "total_tests": 7,
+      "successful_tests": 7,
+      "speed_history": [
+        9.385007437372446,
+        8.754100618630112,
+        7.295291192898423,
+        7.7382259591181635,
+        6.831799915331813,
+        5.654464005386331,
+        5.518404425804283
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-16T04:29:51.775175",
+          "success": true,
+          "speed": 9.385007437372446,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.775995",
+          "success": true,
+          "speed": 8.754100618630112,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.776791",
+          "success": true,
+          "speed": 7.295291192898423,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.777648",
+          "success": true,
+          "speed": 7.7382259591181635,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.778045",
+          "success": true,
+          "speed": 6.831799915331813,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.780130",
+          "success": true,
+          "speed": 5.654464005386331,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.780712",
+          "success": true,
+          "speed": 5.518404425804283,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.5524190503980484,
+      "rating_components": {
+        "speed": 0.9267314913878373,
+        "stability": 1.0,
+        "uptime": 0.01,
+        "consistency": 0.6307468624857526,
+        "freshness": 0.9999871058127043
+      },
+      "category": "B",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 7,
+      "active": true,
+      "staging_until": null,
+      "consecutive_failures": 0
+    },
+    "vless|146.185.242.74|443|ac1b4994": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK",
+        "server": "146.185.242.74",
+        "server_port": 443,
+        "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
+        "flow": "",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/api/wash/v74-de",
+          "headers": {
+            "Host": "cedar74.tidecanvas.top"
+          }
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "cedar74.tidecanvas.top"
+        }
+      },
+      "link": "vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?alpn=http%2F1.1&fp=ios&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&security=tls&sni=cedar74.tidecanvas.top&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "DE",
+      "first_seen": "2026-12-16T04:29:51.778536",
+      "last_seen": "2026-12-16T04:29:51.785771",
+      "total_tests": 6,
+      "successful_tests": 6,
+      "speed_history": [
+        6.534008930774683,
+        3.7584365401544977,
+        3.5377469550385725,
+        4.07773561220019,
+        3.800137775388945,
+        3.2771056060139125
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-16T04:29:51.778536",
+          "success": true,
+          "speed": 6.534008930774683,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.781849",
+          "success": true,
+          "speed": 3.7584365401544977,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.782451",
+          "success": true,
+          "speed": 3.5377469550385725,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.783069",
+          "success": true,
+          "speed": 4.07773561220019,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.783704",
+          "success": true,
+          "speed": 3.800137775388945,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.785771",
+          "success": true,
+          "speed": 3.2771056060139125,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.45732098467201876,
+      "rating_components": {
+        "speed": 0.5278441699049619,
+        "stability": 1.0,
+        "uptime": 0.01,
+        "consistency": 0.477539392022575,
+        "freshness": 0.9999880765917926
+      },
+      "category": "B",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 6,
+      "active": true,
+      "staging_until": null,
+      "consecutive_failures": 0
+    },
+    "vless|37.139.40.128|443|e598c27d": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK",
+        "server": "37.139.40.128",
+        "server_port": 443,
+        "uuid": "e598c27d-3a29-4e29-83bb-58f0feb7a0c1",
+        "flow": "",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/api/notes/v128-de",
+          "headers": {
+            "Host": "notes128.gazette.help"
+          }
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "notes128.gazette.help"
+        }
+      },
+      "link": "vless://e598c27d-3a29-4e29-83bb-58f0feb7a0c1@37.139.40.128:443?security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&fp=firefox&type=ws&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-de#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "DE",
+      "first_seen": "2026-12-16T04:29:51.781215",
+      "last_seen": "2026-12-16T04:29:51.781215",
+      "total_tests": 1,
+      "successful_tests": 1,
+      "speed_history": [
+        3.8577854024202107
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-16T04:29:51.781215",
+          "success": true,
+          "speed": 3.8577854024202107,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 1,
+      "active": false,
+      "staging_until": "2026-12-16T05:29:51.781226",
+      "consecutive_failures": 0
+    },
+    "vless|cedar74.tidecanvas.top|443|ac1b4994": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK",
+        "server": "cedar74.tidecanvas.top",
+        "server_port": 443,
+        "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
+        "flow": "",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/api/wash/v74-de",
+          "headers": {
+            "Host": "cedar74.tidecanvas.top"
+          }
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "cedar74.tidecanvas.top"
+        }
+      },
+      "link": "vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?alpn=http%2F1.1&fp=chrome&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&security=tls&sni=cedar74.tidecanvas.top&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "DE",
+      "first_seen": "2026-12-16T04:29:51.784320",
+      "last_seen": "2026-12-16T04:29:51.846821",
+      "total_tests": 4,
+      "successful_tests": 4,
+      "speed_history": [
+        3.4230537039270765,
+        3.4666468172000506,
+        3.7294728489774034,
+        3.501840350965671
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-16T04:29:51.784320",
+          "success": true,
+          "speed": 3.4230537039270765,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.785040",
+          "success": true,
+          "speed": 3.4666468172000506,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.845986",
+          "success": true,
+          "speed": 3.7294728489774034,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-16T04:29:51.846821",
+          "success": true,
+          "speed": 3.501840350965671,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.4867921138261079,
+      "rating_components": {
+        "speed": 0.4474871098928957,
+        "stability": 1.0,
+        "uptime": 0.01,
+        "consistency": 0.932947176383778,
+        "freshness": 0.9999998280610058
+      },
+      "category": "B",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 4,
+      "active": true,
+      "staging_until": null,
+      "consecutive_failures": 0
+    }
+  },
   "metadata": {
-    "last_cleanup": "2026-12-15T09:04:19.588069"
+    "last_cleanup": "2026-12-16T04:29:51.848499"
   }
 }
