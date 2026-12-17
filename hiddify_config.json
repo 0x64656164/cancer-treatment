@@ -41,26 +41,22 @@
       "type": "selector",
       "tag": "proxy",
       "outbounds": [
-        "EUROPE"
+        "ALL"
       ]
     },
     {
       "type": "selector",
-      "tag": "EUROPE",
+      "tag": "ALL",
       "outbounds": [
-        "EUROPE-auto",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK",
-        "🌐 Anycast-IP | 🇫🇮 [*CIDR] VK",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK-1"
+        "ALL-auto",
+        "🇺🇸 United States [*CIDR] VK"
       ]
     },
     {
       "type": "urltest",
-      "tag": "EUROPE-auto",
+      "tag": "ALL-auto",
       "outbounds": [
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK",
-        "🌐 Anycast-IP | 🇫🇮 [*CIDR] VK",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK-1"
+        "🇺🇸 United States [*CIDR] VK"
       ],
       "url": "http://cp.cloudflare.com/",
       "interval": "10m"
@@ -74,63 +70,14 @@
       "tag": "block"
     },
     {
-      "type": "vless",
-      "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK",
-      "server": "146.185.242.74",
+      "type": "trojan",
+      "tag": "🇺🇸 United States [*CIDR] VK",
+      "server": "185.86.145.143",
       "server_port": 443,
-      "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
-      "flow": "",
-      "packet_encoding": "xudp",
-      "transport": {
-        "type": "ws",
-        "path": "/api/wash/v74-de",
-        "headers": {
-          "Host": "cedar74.tidecanvas.top"
-        }
-      },
+      "password": "4Nbq9qthcWnecVf-cxLsEbjt7vQ7Qy",
       "tls": {
         "enabled": true,
-        "server_name": "cedar74.tidecanvas.top"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🌐 Anycast-IP | 🇫🇮 [*CIDR] VK",
-      "server": "37.139.40.128",
-      "server_port": 443,
-      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
-      "flow": "",
-      "packet_encoding": "xudp",
-      "transport": {
-        "type": "ws",
-        "path": "/api/notes/v128-fi",
-        "headers": {
-          "Host": "notes128.gazette.help"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "notes128.gazette.help"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK-1",
-      "server": "cedar74.tidecanvas.top",
-      "server_port": 443,
-      "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
-      "flow": "",
-      "packet_encoding": "xudp",
-      "transport": {
-        "type": "ws",
-        "path": "/api/wash/v74-de",
-        "headers": {
-          "Host": "cedar74.tidecanvas.top"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "cedar74.tidecanvas.top"
+        "server_name": "node229.overgroup.cloud"
       }
     }
   ],
