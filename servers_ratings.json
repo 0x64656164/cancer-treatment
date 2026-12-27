@@ -1,6 +1,89 @@
 {
-  "servers": {},
+  "servers": {
+    "vless|185.86.147.151|10451|a5d7a287": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK",
+        "server": "185.86.147.151",
+        "server_port": 10451,
+        "uuid": "a5d7a287-a9ff-415f-ab81-02e1a47b88e5",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp",
+        "tls": {
+          "enabled": true,
+          "server_name": "passport.yandex.ru",
+          "reality": {
+            "enabled": true,
+            "public_key": "7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk",
+            "short_id": "5d83969d9d73dcbe"
+          },
+          "utls": {
+            "enabled": true,
+            "fingerprint": "safari"
+          }
+        }
+      },
+      "link": "vless://a5d7a287-a9ff-415f-ab81-02e1a47b88e5@185.86.147.151:10451?flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&pbk=7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk&sid=5d83969d9d73dcbe&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "NL",
+      "first_seen": "2026-12-27T22:44:01.444940",
+      "last_seen": "2026-12-27T22:44:01.446170",
+      "total_tests": 4,
+      "successful_tests": 4,
+      "speed_history": [
+        29.134503984753135,
+        28.405158969448443,
+        12.71055318442523,
+        11.445448696690796
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-27T22:44:01.444940",
+          "success": true,
+          "speed": 29.134503984753135,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-27T22:44:01.445459",
+          "success": true,
+          "speed": 28.405158969448443,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-27T22:44:01.445834",
+          "success": true,
+          "speed": 12.71055318442523,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-27T22:44:01.446170",
+          "success": true,
+          "speed": 11.445448696690796,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.5221168763562287,
+      "rating_components": {
+        "speed": 1.0,
+        "stability": 1.0,
+        "uptime": 0.01,
+        "consistency": 0.1811688733105865,
+        "freshness": 0.9999999268344669
+      },
+      "category": "B",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 4,
+      "active": true,
+      "staging_until": null,
+      "consecutive_failures": 0
+    }
+  },
   "metadata": {
-    "last_cleanup": "2026-12-27T18:38:35.943161"
+    "last_cleanup": "2026-12-27T22:44:01.446933"
   }
 }

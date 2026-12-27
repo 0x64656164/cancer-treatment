@@ -49,14 +49,14 @@
       "tag": "ALL",
       "outbounds": [
         "ALL-auto",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK"
+        "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
       ]
     },
     {
       "type": "urltest",
       "tag": "ALL-auto",
       "outbounds": [
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK"
+        "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
       ],
       "url": "http://cp.cloudflare.com/",
       "interval": "10m"
@@ -71,22 +71,24 @@
     },
     {
       "type": "vless",
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK",
-      "server": "185.86.145.118",
-      "server_port": 2053,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "flow": "",
+      "tag": "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK",
+      "server": "185.86.147.151",
+      "server_port": 10451,
+      "uuid": "a5d7a287-a9ff-415f-ab81-02e1a47b88e5",
+      "flow": "xtls-rprx-vision",
       "packet_encoding": "xudp",
-      "transport": {
-        "type": "ws",
-        "path": "/api/v2/events",
-        "headers": {
-          "Host": "smallyak.com"
-        }
-      },
       "tls": {
         "enabled": true,
-        "server_name": "smallyak.com"
+        "server_name": "passport.yandex.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk",
+          "short_id": "5d83969d9d73dcbe"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
       }
     }
   ],
