@@ -1,89 +1,651 @@
 {
   "servers": {
-    "vless|185.86.147.151|10451|a5d7a287": {
+    "vless|84.23.52.100|24443|8639c538": {
       "outbound": {
         "type": "vless",
-        "tag": "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK",
-        "server": "185.86.147.151",
-        "server_port": 10451,
-        "uuid": "a5d7a287-a9ff-415f-ab81-02e1a47b88e5",
+        "tag": "🇪🇪 Estonia | [*CIDR] VK",
+        "server": "84.23.52.100",
+        "server_port": 24443,
+        "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
         "flow": "xtls-rprx-vision",
         "packet_encoding": "xudp",
         "tls": {
           "enabled": true,
-          "server_name": "passport.yandex.ru",
+          "server_name": "168.113.140.230",
           "reality": {
             "enabled": true,
-            "public_key": "7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk",
-            "short_id": "5d83969d9d73dcbe"
+            "public_key": "2i0Ts_clPXJWv_gtpgo4Wsqrn10V7Y3xI1YGssvVD1w",
+            "short_id": "8d31ee9fb75b3061"
           },
           "utls": {
             "enabled": true,
-            "fingerprint": "safari"
+            "fingerprint": "qq"
           }
         }
       },
-      "link": "vless://a5d7a287-a9ff-415f-ab81-02e1a47b88e5@185.86.147.151:10451?flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&pbk=7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk&sid=5d83969d9d73dcbe&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D%20VK",
+      "link": "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:24443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=168.113.140.230&pbk=2i0Ts_clPXJWv_gtpgo4Wsqrn10V7Y3xI1YGssvVD1w&sid=8d31ee9fb75b3061&fp=firefox#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK",
       "group": "EUROPE",
-      "country": "NL",
-      "first_seen": "2026-12-27T22:44:01.444940",
-      "last_seen": "2026-12-27T22:44:01.446170",
-      "total_tests": 4,
-      "successful_tests": 4,
+      "country": "EE",
+      "first_seen": "2026-12-28T02:31:30.412640",
+      "last_seen": "2026-12-28T02:31:30.415462",
+      "total_tests": 2,
+      "successful_tests": 2,
       "speed_history": [
-        29.134503984753135,
-        28.405158969448443,
-        12.71055318442523,
-        11.445448696690796
+        30.82601132651824,
+        27.915935122146603
       ],
       "check_history": [
         {
-          "timestamp": "2026-12-27T22:44:01.444940",
+          "timestamp": "2026-12-28T02:31:30.412640",
           "success": true,
-          "speed": 29.134503984753135,
+          "speed": 30.82601132651824,
           "latency": null,
           "error": null
         },
         {
-          "timestamp": "2026-12-27T22:44:01.445459",
+          "timestamp": "2026-12-28T02:31:30.415462",
           "success": true,
-          "speed": 28.405158969448443,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-12-27T22:44:01.445834",
-          "success": true,
-          "speed": 12.71055318442523,
-          "latency": null,
-          "error": null
-        },
-        {
-          "timestamp": "2026-12-27T22:44:01.446170",
-          "success": true,
-          "speed": 11.445448696690796,
+          "speed": 27.915935122146603,
           "latency": null,
           "error": null
         }
       ],
-      "rating": 0.5221168763562287,
+      "rating": 0.0,
       "rating_components": {
-        "speed": 1.0,
-        "stability": 1.0,
-        "uptime": 0.01,
-        "consistency": 0.1811688733105865,
-        "freshness": 0.9999999268344669
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
       },
-      "category": "B",
+      "category": "C",
       "quarantine_until": null,
       "bad_hours": [],
-      "consecutive_successes": 4,
-      "active": true,
-      "staging_until": null,
+      "consecutive_successes": 2,
+      "active": false,
+      "staging_until": "2026-12-28T03:31:30.415469",
+      "consecutive_failures": 0
+    },
+    "vless|84.23.52.100|21443|8639c538": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🇩🇪 Germany | [*CIDR] VK",
+        "server": "84.23.52.100",
+        "server_port": 21443,
+        "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp",
+        "tls": {
+          "enabled": true,
+          "server_name": "168.113.140.230",
+          "reality": {
+            "enabled": true,
+            "public_key": "2V705nBMsH_w0dWqRNfD_bjOJhp5Opc1ELgrfiPFggQ",
+            "short_id": "9ecdbcce4f70a126"
+          },
+          "utls": {
+            "enabled": true,
+            "fingerprint": "edge"
+          }
+        }
+      },
+      "link": "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:21443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=168.113.140.230&pbk=2V705nBMsH_w0dWqRNfD_bjOJhp5Opc1ELgrfiPFggQ&sid=9ecdbcce4f70a126&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "DE",
+      "first_seen": "2026-12-28T02:31:30.413131",
+      "last_seen": "2026-12-28T02:31:30.416420",
+      "total_tests": 2,
+      "successful_tests": 2,
+      "speed_history": [
+        29.637234050927205,
+        27.295382223727117
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-28T02:31:30.413131",
+          "success": true,
+          "speed": 29.637234050927205,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-28T02:31:30.416420",
+          "success": true,
+          "speed": 27.295382223727117,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 2,
+      "active": false,
+      "staging_until": "2026-12-28T03:31:30.416425",
+      "consecutive_failures": 0
+    },
+    "vless|84.23.52.100|22443|8639c538": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🇳🇱 The Netherlands | [*CIDR] VK",
+        "server": "84.23.52.100",
+        "server_port": 22443,
+        "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp",
+        "tls": {
+          "enabled": true,
+          "server_name": "168.113.140.230",
+          "reality": {
+            "enabled": true,
+            "public_key": "Hd07C_ohD8zIdawFWDVNBOTasc1X4oHpv653wMDXxQk",
+            "short_id": "994b9e7bc97a9c1f"
+          },
+          "utls": {
+            "enabled": true,
+            "fingerprint": "ios"
+          }
+        }
+      },
+      "link": "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:22443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=168.113.140.230&pbk=Hd07C_ohD8zIdawFWDVNBOTasc1X4oHpv653wMDXxQk&sid=994b9e7bc97a9c1f&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "NL",
+      "first_seen": "2026-12-28T02:31:30.413471",
+      "last_seen": "2026-12-28T02:31:30.414612",
+      "total_tests": 2,
+      "successful_tests": 2,
+      "speed_history": [
+        29.650440200116375,
+        29.121573492236745
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-28T02:31:30.413471",
+          "success": true,
+          "speed": 29.650440200116375,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-28T02:31:30.414612",
+          "success": true,
+          "speed": 29.121573492236745,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 2,
+      "active": false,
+      "staging_until": "2026-12-28T03:31:30.414617",
+      "consecutive_failures": 0
+    },
+    "vless|84.23.52.100|14443|8639c538": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🇪🇪 Estonia | [*CIDR] VK",
+        "server": "84.23.52.100",
+        "server_port": 14443,
+        "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp",
+        "tls": {
+          "enabled": true,
+          "server_name": "ee.cloude.one",
+          "reality": {
+            "enabled": true,
+            "public_key": "2i0Ts_clPXJWv_gtpgo4Wsqrn10V7Y3xI1YGssvVD1w",
+            "short_id": "8d31ee9fb75b3061"
+          },
+          "utls": {
+            "enabled": true,
+            "fingerprint": "edge"
+          }
+        }
+      },
+      "link": "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:14443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ee.cloude.one&pbk=2i0Ts_clPXJWv_gtpgo4Wsqrn10V7Y3xI1YGssvVD1w&sid=8d31ee9fb75b3061&fp=edge#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%7C%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "EE",
+      "first_seen": "2026-12-28T02:31:30.413781",
+      "last_seen": "2026-12-28T02:31:30.413781",
+      "total_tests": 1,
+      "successful_tests": 1,
+      "speed_history": [
+        28.297466255970598
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-28T02:31:30.413781",
+          "success": true,
+          "speed": 28.297466255970598,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 1,
+      "active": false,
+      "staging_until": "2026-12-28T03:31:30.413792",
+      "consecutive_failures": 0
+    },
+    "vless|185.86.147.148|13745|ef5a9722": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🇳🇱 The Netherlands | [*CIDR] VK",
+        "server": "185.86.147.148",
+        "server_port": 13745,
+        "uuid": "ef5a9722-b78f-44de-84ca-f1ab977e932c",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp",
+        "tls": {
+          "enabled": true,
+          "server_name": "res.cdnguard.org",
+          "reality": {
+            "enabled": true,
+            "public_key": "zoQ5Lz62_sEMvHJywCYjYpunMOlGG1rf_jL81iCbwQk",
+            "short_id": "413da1312ccce8fb"
+          },
+          "utls": {
+            "enabled": true,
+            "fingerprint": "qq"
+          }
+        }
+      },
+      "link": "vless://ef5a9722-b78f-44de-84ca-f1ab977e932c@185.86.147.148:13745?flow=xtls-rprx-vision&security=reality&sni=res.cdnguard.org&pbk=zoQ5Lz62_sEMvHJywCYjYpunMOlGG1rf_jL81iCbwQk&sid=413da1312ccce8fb&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "NL",
+      "first_seen": "2026-12-28T02:31:30.414172",
+      "last_seen": "2026-12-28T02:31:30.414994",
+      "total_tests": 2,
+      "successful_tests": 2,
+      "speed_history": [
+        28.6505748180288,
+        28.425147565024847
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-28T02:31:30.414172",
+          "success": true,
+          "speed": 28.6505748180288,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-28T02:31:30.414994",
+          "success": true,
+          "speed": 28.425147565024847,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 2,
+      "active": false,
+      "staging_until": "2026-12-28T03:31:30.414998",
+      "consecutive_failures": 0
+    },
+    "vless|origin7.gifmems.com|13745|ef5a9722": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🇳🇱 The Netherlands | [*CIDR] VK",
+        "server": "origin7.gifmems.com",
+        "server_port": 13745,
+        "uuid": "ef5a9722-b78f-44de-84ca-f1ab977e932c",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp",
+        "tls": {
+          "enabled": true,
+          "server_name": "res.cdnguard.org",
+          "reality": {
+            "enabled": true,
+            "public_key": "zoQ5Lz62_sEMvHJywCYjYpunMOlGG1rf_jL81iCbwQk",
+            "short_id": "413da1312ccce8fb"
+          },
+          "utls": {
+            "enabled": true,
+            "fingerprint": "qq"
+          }
+        }
+      },
+      "link": "vless://ef5a9722-b78f-44de-84ca-f1ab977e932c@origin7.gifmems.com:13745?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=res.cdnguard.org&pbk=zoQ5Lz62_sEMvHJywCYjYpunMOlGG1rf_jL81iCbwQk&sid=413da1312ccce8fb&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "NL",
+      "first_seen": "2026-12-28T02:31:30.415883",
+      "last_seen": "2026-12-28T02:31:30.415883",
+      "total_tests": 1,
+      "successful_tests": 1,
+      "speed_history": [
+        28.334110106133398
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-28T02:31:30.415883",
+          "success": true,
+          "speed": 28.334110106133398,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 1,
+      "active": false,
+      "staging_until": "2026-12-28T03:31:30.415890",
+      "consecutive_failures": 0
+    },
+    "vless|84.23.52.100|31443|8639c538": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🇫🇮 Finland | [*CIDR] VK",
+        "server": "84.23.52.100",
+        "server_port": 31443,
+        "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp",
+        "tls": {
+          "enabled": true,
+          "server_name": "168.113.140.230",
+          "reality": {
+            "enabled": true,
+            "public_key": "NbM-wZNFaIVCcNm-kBWn9LjaGqDilHDyMnkkZR9dSRY",
+            "short_id": "57e9cdb380db42e9"
+          },
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          }
+        }
+      },
+      "link": "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:31443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=168.113.140.230&pbk=NbM-wZNFaIVCcNm-kBWn9LjaGqDilHDyMnkkZR9dSRY&sid=57e9cdb380db42e9&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "FI",
+      "first_seen": "2026-12-28T02:31:30.416842",
+      "last_seen": "2026-12-28T02:31:30.417375",
+      "total_tests": 2,
+      "successful_tests": 2,
+      "speed_history": [
+        27.0809924378572,
+        26.82855671287067
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-28T02:31:30.416842",
+          "success": true,
+          "speed": 27.0809924378572,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-28T02:31:30.417375",
+          "success": true,
+          "speed": 26.82855671287067,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 2,
+      "active": false,
+      "staging_until": "2026-12-28T03:31:30.417380",
+      "consecutive_failures": 0
+    },
+    "vless|84.23.52.100|35443|8639c538": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🇹🇷 Turkey | [*CIDR] VK",
+        "server": "84.23.52.100",
+        "server_port": 35443,
+        "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp",
+        "tls": {
+          "enabled": true,
+          "server_name": "168.113.140.230",
+          "reality": {
+            "enabled": true,
+            "public_key": "0Ia1sCfeLI-5G5W3IJS5S-mrI7Aqh6cTq_zjbX-F0Sc",
+            "short_id": "7e65f4ee76a5f288"
+          },
+          "utls": {
+            "enabled": true,
+            "fingerprint": "qq"
+          }
+        }
+      },
+      "link": "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:35443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=168.113.140.230&pbk=0Ia1sCfeLI-5G5W3IJS5S-mrI7Aqh6cTq_zjbX-F0Sc&sid=7e65f4ee76a5f288&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "TR",
+      "first_seen": "2026-12-28T02:31:30.417827",
+      "last_seen": "2026-12-28T02:31:30.418477",
+      "total_tests": 2,
+      "successful_tests": 2,
+      "speed_history": [
+        25.918041330813974,
+        25.38853084443635
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-28T02:31:30.417827",
+          "success": true,
+          "speed": 25.918041330813974,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-28T02:31:30.418477",
+          "success": true,
+          "speed": 25.38853084443635,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 2,
+      "active": false,
+      "staging_until": "2026-12-28T03:31:30.418482",
+      "consecutive_failures": 0
+    },
+    "vless|84.23.52.100|33443|8639c538": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🇺🇸 United States [*CIDR] VK",
+        "server": "84.23.52.100",
+        "server_port": 33443,
+        "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp",
+        "tls": {
+          "enabled": true,
+          "server_name": "168.113.140.230",
+          "reality": {
+            "enabled": true,
+            "public_key": "ESA_22JlFbpn_O5KNfnBypvcm73ZXpIj7wCqt2f86Fg",
+            "short_id": "9a352ffdf73da293"
+          },
+          "utls": {
+            "enabled": true,
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      "link": "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:33443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=168.113.140.230&pbk=ESA_22JlFbpn_O5KNfnBypvcm73ZXpIj7wCqt2f86Fg&sid=9a352ffdf73da293&fp=ios#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "US",
+      "first_seen": "2026-12-28T02:31:30.418981",
+      "last_seen": "2026-12-28T02:31:30.421005",
+      "total_tests": 2,
+      "successful_tests": 2,
+      "speed_history": [
+        23.51630640930281,
+        23.22872028831395
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-28T02:31:30.418981",
+          "success": true,
+          "speed": 23.51630640930281,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-28T02:31:30.421005",
+          "success": true,
+          "speed": 23.22872028831395,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 2,
+      "active": false,
+      "staging_until": "2026-12-28T03:31:30.421011",
+      "consecutive_failures": 0
+    },
+    "vless|84.23.52.100|30443|8639c538": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🇿🇦 South Africa | [*CIDR] VK",
+        "server": "84.23.52.100",
+        "server_port": 30443,
+        "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp",
+        "tls": {
+          "enabled": true,
+          "server_name": "168.113.140.230",
+          "reality": {
+            "enabled": true,
+            "public_key": "8-lVD9TDgAuKvDKI4GxokgSp-Tsv-eftbUSU0uAErwU",
+            "short_id": "f746ec64971192bf"
+          },
+          "utls": {
+            "enabled": true,
+            "fingerprint": "edge"
+          }
+        }
+      },
+      "link": "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:30443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=168.113.140.230&pbk=8-lVD9TDgAuKvDKI4GxokgSp-Tsv-eftbUSU0uAErwU&sid=f746ec64971192bf&fp=firefox#%F0%9F%87%BF%F0%9F%87%A6%20South%20Africa%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "ZA",
+      "first_seen": "2026-12-28T02:31:30.419667",
+      "last_seen": "2026-12-28T02:31:30.420261",
+      "total_tests": 2,
+      "successful_tests": 2,
+      "speed_history": [
+        23.791608616810063,
+        23.487616116467137
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-28T02:31:30.419667",
+          "success": true,
+          "speed": 23.791608616810063,
+          "latency": null,
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-28T02:31:30.420261",
+          "success": true,
+          "speed": 23.487616116467137,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 2,
+      "active": false,
+      "staging_until": "2026-12-28T03:31:30.420272",
       "consecutive_failures": 0
     }
   },
   "metadata": {
-    "last_cleanup": "2026-12-27T22:44:01.446933"
+    "last_cleanup": "2026-12-28T02:31:33.386350"
   }
 }
