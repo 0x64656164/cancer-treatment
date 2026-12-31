@@ -1,6 +1,65 @@
 {
-  "servers": {},
+  "servers": {
+    "vless|185.86.147.85|9443|06285b43": {
+      "outbound": {
+        "type": "vless",
+        "tag": "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK",
+        "server": "185.86.147.85",
+        "server_port": 9443,
+        "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp",
+        "tls": {
+          "enabled": true,
+          "server_name": "smotrim.ru",
+          "reality": {
+            "enabled": true,
+            "public_key": "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc",
+            "short_id": "a72e90b4"
+          },
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          }
+        }
+      },
+      "link": "vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?type=tcp&security=reality&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&flow=xtls-rprx-vision&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%B7%20%F0%9F%87%B5%F0%9F%87%B1%20%7C%20%5B%2ACIDR%5D%20VK",
+      "group": "EUROPE",
+      "country": "PL",
+      "first_seen": "2026-12-31T01:36:06.751023",
+      "last_seen": "2026-12-31T01:36:06.751023",
+      "total_tests": 1,
+      "successful_tests": 1,
+      "speed_history": [
+        0.7209344324023604
+      ],
+      "check_history": [
+        {
+          "timestamp": "2026-12-31T01:36:06.751023",
+          "success": true,
+          "speed": 0.7209344324023604,
+          "latency": null,
+          "error": null
+        }
+      ],
+      "rating": 0.0,
+      "rating_components": {
+        "speed": 0.0,
+        "stability": 0.0,
+        "uptime": 0.0,
+        "consistency": 0.0,
+        "freshness": 0.0
+      },
+      "category": "C",
+      "quarantine_until": null,
+      "bad_hours": [],
+      "consecutive_successes": 1,
+      "active": false,
+      "staging_until": "2026-12-31T02:36:06.751050",
+      "consecutive_failures": 0
+    }
+  },
   "metadata": {
-    "last_cleanup": "2026-12-30T20:58:15.677231"
+    "last_cleanup": "2026-12-31T01:36:06.751775"
   }
 }

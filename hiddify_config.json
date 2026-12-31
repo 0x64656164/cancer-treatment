@@ -49,32 +49,14 @@
       "tag": "ALL",
       "outbounds": [
         "ALL-auto",
-        "🇪🇪 Estonia | [*CIDR] VK",
-        "🇩🇪 Germany | [*CIDR] VK",
-        "🇳🇱 The Netherlands | [*CIDR] VK",
-        "🇪🇪 Estonia | [*CIDR] VK-1",
-        "🇳🇱 The Netherlands | [*CIDR] VK-1",
-        "🇳🇱 The Netherlands | [*CIDR] VK-2",
-        "🇫🇮 Finland | [*CIDR] VK",
-        "🇹🇷 Turkey | [*CIDR] VK",
-        "🇺🇸 United States [*CIDR] VK",
-        "🇿🇦 South Africa | [*CIDR] VK"
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
       ]
     },
     {
       "type": "urltest",
       "tag": "ALL-auto",
       "outbounds": [
-        "🇪🇪 Estonia | [*CIDR] VK",
-        "🇩🇪 Germany | [*CIDR] VK",
-        "🇳🇱 The Netherlands | [*CIDR] VK",
-        "🇪🇪 Estonia | [*CIDR] VK-1",
-        "🇳🇱 The Netherlands | [*CIDR] VK-1",
-        "🇳🇱 The Netherlands | [*CIDR] VK-2",
-        "🇫🇮 Finland | [*CIDR] VK",
-        "🇹🇷 Turkey | [*CIDR] VK",
-        "🇺🇸 United States [*CIDR] VK",
-        "🇿🇦 South Africa | [*CIDR] VK"
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
       ],
       "url": "http://cp.cloudflare.com/",
       "interval": "10m"
@@ -89,221 +71,23 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇪 Estonia | [*CIDR] VK",
-      "server": "84.23.52.100",
-      "server_port": 24443,
-      "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
+      "tag": "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK",
+      "server": "185.86.147.85",
+      "server_port": 9443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "flow": "xtls-rprx-vision",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "168.113.140.230",
+        "server_name": "smotrim.ru",
         "reality": {
           "enabled": true,
-          "public_key": "2i0Ts_clPXJWv_gtpgo4Wsqrn10V7Y3xI1YGssvVD1w",
-          "short_id": "8d31ee9fb75b3061"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 Germany | [*CIDR] VK",
-      "server": "84.23.52.100",
-      "server_port": 21443,
-      "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
-      "flow": "xtls-rprx-vision",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "168.113.140.230",
-        "reality": {
-          "enabled": true,
-          "public_key": "2V705nBMsH_w0dWqRNfD_bjOJhp5Opc1ELgrfiPFggQ",
-          "short_id": "9ecdbcce4f70a126"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇳🇱 The Netherlands | [*CIDR] VK",
-      "server": "84.23.52.100",
-      "server_port": 22443,
-      "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
-      "flow": "xtls-rprx-vision",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "168.113.140.230",
-        "reality": {
-          "enabled": true,
-          "public_key": "Hd07C_ohD8zIdawFWDVNBOTasc1X4oHpv653wMDXxQk",
-          "short_id": "994b9e7bc97a9c1f"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇪 Estonia | [*CIDR] VK-1",
-      "server": "84.23.52.100",
-      "server_port": 14443,
-      "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
-      "flow": "xtls-rprx-vision",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "ee.cloude.one",
-        "reality": {
-          "enabled": true,
-          "public_key": "2i0Ts_clPXJWv_gtpgo4Wsqrn10V7Y3xI1YGssvVD1w",
-          "short_id": "8d31ee9fb75b3061"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇳🇱 The Netherlands | [*CIDR] VK-1",
-      "server": "185.86.147.148",
-      "server_port": 13745,
-      "uuid": "ef5a9722-b78f-44de-84ca-f1ab977e932c",
-      "flow": "xtls-rprx-vision",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "res.cdnguard.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "zoQ5Lz62_sEMvHJywCYjYpunMOlGG1rf_jL81iCbwQk",
-          "short_id": "413da1312ccce8fb"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇳🇱 The Netherlands | [*CIDR] VK-2",
-      "server": "origin7.gifmems.com",
-      "server_port": 13745,
-      "uuid": "ef5a9722-b78f-44de-84ca-f1ab977e932c",
-      "flow": "xtls-rprx-vision",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "res.cdnguard.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "zoQ5Lz62_sEMvHJywCYjYpunMOlGG1rf_jL81iCbwQk",
-          "short_id": "413da1312ccce8fb"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 Finland | [*CIDR] VK",
-      "server": "84.23.52.100",
-      "server_port": 31443,
-      "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
-      "flow": "xtls-rprx-vision",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "168.113.140.230",
-        "reality": {
-          "enabled": true,
-          "public_key": "NbM-wZNFaIVCcNm-kBWn9LjaGqDilHDyMnkkZR9dSRY",
-          "short_id": "57e9cdb380db42e9"
+          "public_key": "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc",
+          "short_id": "a72e90b4"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 Turkey | [*CIDR] VK",
-      "server": "84.23.52.100",
-      "server_port": 35443,
-      "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
-      "flow": "xtls-rprx-vision",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "168.113.140.230",
-        "reality": {
-          "enabled": true,
-          "public_key": "0Ia1sCfeLI-5G5W3IJS5S-mrI7Aqh6cTq_zjbX-F0Sc",
-          "short_id": "7e65f4ee76a5f288"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 United States [*CIDR] VK",
-      "server": "84.23.52.100",
-      "server_port": 33443,
-      "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
-      "flow": "xtls-rprx-vision",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "168.113.140.230",
-        "reality": {
-          "enabled": true,
-          "public_key": "ESA_22JlFbpn_O5KNfnBypvcm73ZXpIj7wCqt2f86Fg",
-          "short_id": "9a352ffdf73da293"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇿🇦 South Africa | [*CIDR] VK",
-      "server": "84.23.52.100",
-      "server_port": 30443,
-      "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
-      "flow": "xtls-rprx-vision",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "168.113.140.230",
-        "reality": {
-          "enabled": true,
-          "public_key": "8-lVD9TDgAuKvDKI4GxokgSp-Tsv-eftbUSU0uAErwU",
-          "short_id": "f746ec64971192bf"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
         }
       }
     }
