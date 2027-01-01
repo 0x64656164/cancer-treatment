@@ -39,24 +39,28 @@
       "type": "selector",
       "tag": "proxy",
       "outbounds": [
-        "ALL"
+        "EUROPE"
       ]
     },
     {
       "type": "selector",
-      "tag": "ALL",
+      "tag": "EUROPE",
       "outbounds": [
-        "ALL-auto",
+        "EUROPE-auto",
         "🇸🇪 Sweden | [*CIDR] VK",
-        "🇳🇱 The Netherlands | [*CIDR] VK"
+        "🌐 Anycast-IP | 🇳🇱 [*CIDR] VK",
+        "🇫🇮 Finland | [*CIDR] VK",
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK"
       ]
     },
     {
       "type": "urltest",
-      "tag": "ALL-auto",
+      "tag": "EUROPE-auto",
       "outbounds": [
         "🇸🇪 Sweden | [*CIDR] VK",
-        "🇳🇱 The Netherlands | [*CIDR] VK"
+        "🌐 Anycast-IP | 🇳🇱 [*CIDR] VK",
+        "🇫🇮 Finland | [*CIDR] VK",
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK"
       ],
       "url": "http://cp.cloudflare.com/",
       "interval": "10m"
@@ -84,23 +88,67 @@
     },
     {
       "type": "vless",
-      "tag": "🇳🇱 The Netherlands | [*CIDR] VK",
-      "server": "212.233.97.7",
-      "server_port": 4443,
-      "uuid": "cfdece4b-8f92-42ef-a9ff-ccc48dc92125",
+      "tag": "🌐 Anycast-IP | 🇳🇱 [*CIDR] VK",
+      "server": "185.86.147.151",
+      "server_port": 10451,
+      "uuid": "a5d7a287-a9ff-415f-ab81-02e1a47b88e5",
       "flow": "xtls-rprx-vision",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "rozetked.me",
+        "server_name": "passport.yandex.ru",
         "reality": {
           "enabled": true,
-          "public_key": "KDxxzdiYkpaZ6_Z5P6nV-kYQzOaz3VTn92yOi5uZyGc",
-          "short_id": ""
+          "public_key": "7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk",
+          "short_id": "5d83969d9d73dcbe"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 Finland | [*CIDR] VK",
+      "server": "85.192.34.9",
+      "server_port": 443,
+      "uuid": "1a1d0c59-47d3-45d8-8a25-f1d5db926019",
+      "flow": "xtls-rprx-vision",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "cur-hetz1.lunarcheck.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4",
+          "short_id": "abcd1234"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK",
+      "server": "fsdfgdfgr3.whitenw.net",
+      "server_port": 9443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "smotrim.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc",
+          "short_id": "a72e90b4"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
         }
       }
     }
